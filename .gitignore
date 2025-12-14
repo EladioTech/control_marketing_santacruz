@@ -1,0 +1,14 @@
+# 🔐 Datos sensibles
+*.json
+
+# 💾 Backups locales
+backup/
+backups/
+
+# 🧪 Archivos temporales
+*.log
+*.tmp
+
+# 🖥️ Sistema
+.DS_Store
+Thumbs.db
